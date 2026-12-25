@@ -1,0 +1,6 @@
+{
+  "name": "আমার দোকান হিসাব",
+  "description": "দোকানের ক্রেতাদের বাকি ও জমার হিসাব রাখার সহজ অফলাইন বাংলা অ্যাপ।",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

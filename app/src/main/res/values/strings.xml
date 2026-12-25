@@ -1,0 +1,107 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">আমার দোকান হিসাব</string>
+    <string name="app_subtitle">সহজ অফলাইন বাকি হিসাব</string>
+
+    <!-- Summary Header -->
+    <string name="total_outstanding_due_label">মোট বকেয়া বাকি</string>
+    <string name="offline_badge">অফলাইন সুরক্ষিত</string>
+    <string name="total_customers_label">মোট ক্রেতা</string>
+    <string name="customers_with_due_label">বাকি আছে</string>
+    <string name="all_clear_summary">কোনো বাকি নেই</string>
+
+    <!-- Search & Filter -->
+    <string name="search_customers_placeholder">নাম দিয়ে ক্রেতা খুঁজুন…</string>
+    <string name="clear_search_cd">অনুসন্ধান মুছুন</string>
+    <string name="filter_all">সবাই (%1$s)</string>
+    <string name="filter_with_due">বাকি আছে (%1$s)</string>
+    <string name="customers_section_title">ক্রেতাদের তালিকা</string>
+
+    <!-- Customer Card -->
+    <string name="current_due_label">বর্তমান বাকি</string>
+    <string name="paid_badge">পরিশোধিত</string>
+    <string name="action_add_due">বাকি যোগ</string>
+    <string name="action_receive_payment">জমা নিন</string>
+    <string name="action_edit_cd">ক্রেতার তথ্য সম্পাদনা করুন</string>
+    <string name="action_delete_cd">ক্রেতা মুছে ফেলুন</string>
+    <string name="customer_avatar_cd">%1$s এর প্রোফাইল</string>
+    <string name="no_phone_number">নম্বর নেই</string>
+
+    <!-- Empty States -->
+    <string name="empty_illustration_cd">দোকানের হিসাব খাতা</string>
+    <string name="empty_title">এখনও কোনো ক্রেতা যোগ করা হয়নি</string>
+    <string name="empty_subtitle">প্রথম ক্রেতার নাম ও মোবাইল নম্বর যোগ করে সহজভাবে বাকি-জমার হিসাব শুরু করুন।</string>
+    <string name="empty_add_cta">নতুন ক্রেতা যোগ করুন</string>
+    <string name="empty_search_title">কোনো ক্রেতা পাওয়া যায়নি</string>
+    <string name="empty_search_subtitle">“%1$s” নামের সাথে কোনো ক্রেতা মেলেনি।</string>
+    <string name="empty_filter_due_title">কোনো বকেয়া বাকি নেই</string>
+    <string name="empty_filter_due_subtitle">দারুণ! আপনার সব ক্রেতার হিসাব পরিশোধিত আছে।</string>
+    <string name="reset_filter_cta">সব ক্রেতা দেখুন</string>
+
+    <!-- FAB -->
+    <string name="fab_add_customer">নতুন ক্রেতা</string>
+
+    <!-- Dialog: Add / Edit Customer -->
+    <string name="dialog_add_customer_title">নতুন ক্রেতা যোগ করুন</string>
+    <string name="dialog_edit_customer_title">ক্রেতার তথ্য পরিবর্তন</string>
+    <string name="label_customer_name">ক্রেতার নাম</string>
+    <string name="placeholder_customer_name">যেমন: করিম মিয়া</string>
+    <string name="label_mobile_number">মোবাইল নম্বর</string>
+    <string name="placeholder_mobile_number">যেমন: ০১৭XXXXXXXX</string>
+    <string name="label_initial_due">শুরুর বাকি টাকা (ঐচ্ছিক)</string>
+    <string name="label_current_due_edit">বর্তমান বাকি টাকা</string>
+    <string name="placeholder_amount">যেমন: ৫০০</string>
+    <string name="taka_symbol">৳</string>
+
+    <!-- Dialog: Add Due -->
+    <string name="dialog_add_due_title">বাকি যোগ করুন</string>
+    <string name="label_add_due_amount">নতুন বাকির পরিমাণ (৳)</string>
+    <string name="preview_current_due">বর্তমান বাকি</string>
+    <string name="preview_new_due">নতুন মোট বাকি</string>
+    <string name="quick_amount_100">+১০০</string>
+    <string name="quick_amount_500">+৫০০</string>
+    <string name="quick_amount_1000">+১,০০০</string>
+
+    <!-- Dialog: Receive Payment -->
+    <string name="dialog_receive_payment_title">জমা গ্রহণ করুন</string>
+    <string name="label_payment_amount">জমার পরিমাণ (৳)</string>
+    <string name="preview_remaining_due">অবশিষ্ট বাকি</string>
+    <string name="btn_full_payment">সম্পূর্ণ পরিশোধ (%1$s)</string>
+    <string name="no_due_to_collect">এই ক্রেতার কোনো বাকি নেই</string>
+
+    <!-- Dialog: Delete Confirmation -->
+    <string name="dialog_delete_title">ক্রেতা মুছে ফেলবেন?</string>
+    <string name="dialog_delete_message">আপনি কি নিশ্চিত যে “%1$s”-এর তথ্য ও %2$s বাকি হিসাব স্থায়ীভাবে মুছে ফেলতে চান?</string>
+    <string name="dialog_delete_message_no_due">আপনি কি নিশ্চিত যে “%1$s”-এর তথ্য স্থায়ীভাবে মুছে ফেলতে চান?</string>
+
+    <!-- Buttons -->
+    <string name="btn_save">সংরক্ষণ করুন</string>
+    <string name="btn_update">আপডেট করুন</string>
+    <string name="btn_cancel">বাতিল</string>
+    <string name="btn_delete">মুছে ফেলুন</string>
+    <string name="btn_confirm_due">বাকি যোগ করুন</string>
+    <string name="btn_confirm_payment">জমা সংরক্ষণ</string>
+
+    <!-- Validation Errors -->
+    <string name="error_name_required">অনুগ্রহ করে ক্রেতার নাম লিখুন</string>
+    <string name="error_phone_required">অনুগ্রহ করে মোবাইল নম্বর লিখুন</string>
+    <string name="error_phone_invalid">সঠিক মোবাইল নম্বর লিখুন (কমপক্ষে ৬ সংখ্যা)</string>
+    <string name="error_amount_invalid">সঠিক টাকার পরিমাণ লিখুন</string>
+    <string name="error_amount_positive">টাকার পরিমাণ ০-এর বেশি হতে হবে</string>
+    <string name="error_amount_too_large">টাকার পরিমাণ অনেক বড়</string>
+    <string name="error_payment_exceeds_due">জমার পরিমাণ বর্তমান বাকির (%1$s) বেশি হতে পারে না</string>
+    <string name="error_negative_due">বাকির পরিমাণ ০-এর কম হতে পারে না</string>
+    <string name="error_generic_save">তথ্য সংরক্ষণ করা যায়নি। আবার চেষ্টা করুন।</string>
+
+    <!-- Snackbar Feedback -->
+    <string name="msg_customer_added">“%1$s” সফলভাবে যোগ করা হয়েছে</string>
+    <string name="msg_customer_updated">“%1$s”-এর তথ্য আপডেট হয়েছে</string>
+    <string name="msg_customer_deleted">“%1$s”-কে তালিকা থেকে মুছে ফেলা হয়েছে</string>
+    <string name="msg_due_added">%1$s বাকি যোগ হয়েছে</string>
+    <string name="msg_payment_received">%1$s জমা নেওয়া হয়েছে</string>
+    <string name="msg_payment_cleared">হিসাব সম্পূর্ণ পরিশোধিত হয়েছে</string>
+
+    <!-- Error state -->
+    <string name="error_loading_title">তথ্য লোড করা যায়নি</string>
+    <string name="btn_retry">আবার চেষ্টা করুন</string>
+</resources>
