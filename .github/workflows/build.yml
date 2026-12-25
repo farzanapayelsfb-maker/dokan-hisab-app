@@ -1,4 +1,4 @@
-name: Build APK
+name: Build Release APK
 on: [push]
 jobs:
   build:
@@ -9,10 +9,16 @@ jobs:
         with:
           distribution: 'temurin'
           java-version: '17'
-      - run: keytool -genkey -v -keystore debug.keystore -storepass android -alias androiddebugkey -keypass android -keyalg RSA -keysize 2048 -validity 10000 -dname "CN=Android Debug,O=Android,C=US"
-      - run: chmod +x gradlew && ./gradlew assembleDebug
+      - name: Generate Keystore
+        run: keytool -genkey -v -keystore release.jks -storepass 123456 -alias mykey -keypass 123456 -keyalg RSA -keysize 2048 -validity 10000 -dname "CN=AmarDokan,O=Store,C=BD"
+      - name: Build Unsigned Release
+        run: chmod +x gradlew && ./gradlew assembleRelease
+      - name: Sign APK
+        run: |
+          BUILD_TOOLS=$(ls -d $ANDROID_HOME/build-tools/* | tail -n 1)
+          $BUILD_TOOLS/zipalign -v -p 4 app/build/outputs/apk/release/app-release-unsigned.apk app-aligned.apk
+          $BUILD_TOOLS/apksigner sign --ks release.jks --ks-pass pass:123456 --key-pass pass:123456 --out AmarDokanHisab-Release.apk app-aligned.apk
       - uses: actions/upload-artifact@v4
         with:
-          name: amar-dokan-hisab
-          path: app/build/outputs/apk/debug/*.apk
-
+          name: AmarDokanHisab-Signed
+          path: AmarDokanHisab-Release.apk
